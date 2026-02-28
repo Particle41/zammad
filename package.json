@@ -75,7 +75,7 @@
     "eslint-plugin-zammad": "file:.eslint-plugin-zammad",
     "jsdom": "^27.1.0",
     "markdownlint-cli2": "^0.18.1",
-    "minimatch": "^10.1.1",
+    "minimatch": "^10.2.3",
     "mock-apollo-client": "^1.4.0",
     "oxlint": "^1.28.0",
     "prettier": "^3.6.2",
